@@ -660,6 +660,15 @@
         }
       }
 
+      #web { scroll-margin-top: 76px; background: var(--paper); }
+      #web h2 { line-height: 1.12; }
+      .web-service img { width: clamp(160px, 24vw, 360px); height: auto; border-radius: 0; }
+      @media (max-width: 680px) {
+        #web { scroll-margin-top: 0; }
+        .web-service { grid-template-columns: minmax(0, 1fr); }
+        .web-service img { width: 100%; }
+      }
+
       @media (prefers-reduced-motion: reduce) {
         .product-wall { scroll-snap-type: x proximity; }
       }
@@ -674,6 +683,7 @@
       <nav aria-label="주요 메뉴">
         <a href="#studio">STUDIO</a>
         <a href="#apps">APPS</a>
+        <a href="#web">WEB</a>
         <a href="#contact">CONTACT</a>
         <a href="./app-ads.txt">APP-ADS</a>
       </nav>
@@ -695,6 +705,7 @@
           <p class="lead">LABHUB는 공모주, 운세, 루틴, 교대근무, 성경, 가계부처럼 매일 반복되는 순간을 앱으로 정리합니다. 크게 설명하지 않아도 바로 열고, 바로 쓰고, 다시 이어갈 수 있는 생활형 모바일 도구를 만듭니다.</p>
           <div class="actions">
             <a class="btn" href="#apps">앱 보기</a>
+            <a class="btn alt" href="#web">웹서비스 소개</a>
             <a class="btn alt" href="mailto:qnqnckck@gmail.com">문의하기</a>
           </div>
         </div>
@@ -766,6 +777,20 @@
             <p>앱만 만들지 않습니다. 스토어 제출에 필요한 마케팅, 지원, 개인정보 URL도 함께 관리합니다.</p>
           </article>
         </div>
+      </section>
+
+      <section id="web" class="section" aria-labelledby="web-title">
+        <div class="section-head">
+          <h2 id="web-title">웹서비스 소개</h2>
+        </div>
+        <article class="featured-app web-service">
+          <img src="./images/exam-observatory.jpg" alt="부정시험 의심 관측소 대시보드 화면" loading="lazy">
+          <div>
+            <h3>부정시험 의심 관측소</h3>
+            <p>전문자격시험과 LEET의 연도별 성적 분포를 살펴보세요. 합격자 평균과 고득점자 비율이 크게 달라진 해를 찾아보고, 관련 보도도 함께 읽을 수 있습니다.</p>
+          </div>
+          <div class="links"><a href="https://부정시험관측소.웹.한국/">관측소 열기</a></div>
+        </article>
       </section>
 
       <section id="apps" class="section apps" aria-label="LABHUB 앱 목록">
