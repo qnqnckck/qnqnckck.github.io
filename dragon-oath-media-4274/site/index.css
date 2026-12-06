@@ -630,3 +630,5 @@ a:focus-visible, summary:focus-visible {outline:3px solid #345d96; outline-offse
 .store-links {flex-wrap:wrap;row-gap:4px;}
 @media (min-width:960px) and (max-width:1159px) {.layout {grid-template-columns:minmax(0,1fr) minmax(350px,450px) 150px;gap:16px;padding:0 16px;} .download-panel,.qr-card {width:150px;} .qr-card {height:150px;} .aside h2 {font-size:2.6rem;}}
 
+
+.hero-card .hero-ios { position:relative; z-index:1; margin-top:14px; color:#fff; background:#222; }
